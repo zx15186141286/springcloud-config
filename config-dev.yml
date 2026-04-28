@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: config-client
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:7001/eureka
+
+info:
+  profile: dev
+  version: 1.0.0
+  description: This is the dev environment configuration
+  
