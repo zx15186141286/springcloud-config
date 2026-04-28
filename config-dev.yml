@@ -1,3 +1,4 @@
+
 server:
   port: 8080
 
@@ -13,5 +14,6 @@ eureka:
 info:
   profile: dev
   version: 1.0.0
+  age: 25
   description: This is the dev environment configuration
   
