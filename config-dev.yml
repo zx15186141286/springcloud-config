@@ -14,6 +14,6 @@ eureka:
 info:
   profile: dev
   version: 1.0.0
-  age: 25
+  age: 30
   description: This is the dev environment configuration
   
